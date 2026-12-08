@@ -1,0 +1,6 @@
+{
+  "name": "Highway Bike Rush",
+  "description": "Realistic 3D endless highway motorcycle racing game built with Three.js for desktop and mobile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
